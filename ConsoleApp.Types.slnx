@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ConsoleApp.Daemons/ConsoleApp.Daemons.csproj" />
+  <Project Path="ConsoleApp.SelfHostedServices/ConsoleApp.SelfHostedServices.csproj" />
+  <Project Path="ConsoleAppBasic/ConsoleAppBasic.csproj" />
+</Solution>
